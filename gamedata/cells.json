@@ -7324,6 +7324,54 @@
     "effectDefs": {}
   },
   {
+    "id": "Equip_Special_1128_Def",
+    "imgFile": "Equip_Special_1128_Def.png",
+    "iconUrl": "/assets/cells-icon/Equip_Special_1128_Def.png",
+    "name": "防衛細胞（霧嶋董香專屬）",
+    "rarity": 6,
+    "statType": "DEF",
+    "baseStat": null,
+    "stat1": null,
+    "stat2": null,
+    "stat3": null,
+    "stat4": null,
+    "factors": [
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      }
+    ],
+    "description": "側重提升防守能力的Rc細胞，角色裝備後可極大提升防禦力",
+    "uniqueSkillName": "防衛細胞（霧嶋董香專屬）",
+    "uniqueSkillSegments": [
+      {
+        "text": "側重提升防守能力的Rc細胞，角色裝備後可極大提升防禦力",
+        "isEffect": false
+      }
+    ],
+    "effectDefs": {}
+  },
+  {
     "id": "Equip_Special_1129_Atk",
     "imgFile": "Equip_Special_1129_Atk.png",
     "iconUrl": "/assets/cells-icon/Equip_Special_1129_Atk.png",
@@ -8283,6 +8331,66 @@
     }
   },
   {
+    "id": "Equip_Special_1149_Hp",
+    "imgFile": "Equip_Special_1149_Hp.png",
+    "iconUrl": "/assets/cells-icon/Equip_Special_1149_Hp.png",
+    "name": "再生細胞【安定區】",
+    "rarity": 6,
+    "statType": "HP",
+    "baseStat": null,
+    "stat1": null,
+    "stat2": null,
+    "stat3": null,
+    "stat4": null,
+    "factors": [
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      }
+    ],
+    "description": "側重提升存活能力的Rc細胞，角色裝備後可極大提升生命值",
+    "uniqueSkillName": "再生細胞【安定區】",
+    "uniqueSkillSegments": [
+      {
+        "text": "【補位也生效】【援助也生效】戰鬥開始和我方回合開始時，使我方全體獲得",
+        "isEffect": false
+      },
+      {
+        "text": "能力上升",
+        "isEffect": true,
+        "effectName": "能力上升",
+        "effectDesc": "*能力上升：基本能力值增加4%，暴擊防禦增加5%，吸血率增加8%"
+      },
+      {
+        "text": "效果，我方生命值比例最低的角色生命值每低25%，使敵方全體攻擊力減少4%，最多16%",
+        "isEffect": false
+      }
+    ],
+    "effectDefs": {
+      "能力上升": "*能力上升：基本能力值增加4%，暴擊防禦增加5%，吸血率增加8%"
+    }
+  },
+  {
     "id": "Equip_Special_1160_Atk",
     "imgFile": "Equip_Special_1160_Atk.png",
     "iconUrl": "/assets/cells-icon/Equip_Special_1160_Atk.png",
@@ -8430,5 +8538,53 @@
     "effectDefs": {
       "警戒": "*警戒：迴避1次主動技能，持續1回合"
     }
+  },
+  {
+    "id": "Equip_Special_1168_Hp",
+    "imgFile": "Equip_Special_1168_Hp.png",
+    "iconUrl": "/assets/cells-icon/Equip_Special_1168_Hp.png",
+    "name": "再生細胞（金木研專屬）",
+    "rarity": 6,
+    "statType": "HP",
+    "baseStat": null,
+    "stat1": null,
+    "stat2": null,
+    "stat3": null,
+    "stat4": null,
+    "factors": [
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      },
+      {
+        "stat": "Hp",
+        "name": "生命值",
+        "valuePct": 1.5,
+        "iconUrl": "/assets/cells-factor/JS_icon_attr_hp_3.png"
+      }
+    ],
+    "description": "側重提升存活能力的Rc細胞，角色裝備後可極大提升生命值",
+    "uniqueSkillName": "再生細胞（金木研專屬）",
+    "uniqueSkillSegments": [
+      {
+        "text": "側重提升存活能力的Rc細胞，角色裝備後可極大提升生命值",
+        "isEffect": false
+      }
+    ],
+    "effectDefs": {}
   }
 ]

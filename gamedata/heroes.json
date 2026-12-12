@@ -26120,9 +26120,9 @@
     "rarity": "SSR",
     "organization": "青桐樹",
     "stats": {
-      "hp": 691520,
-      "atk": 43917,
-      "def": 32780
+      "hp": 726732,
+      "atk": 44492,
+      "def": 33799
     },
     "attribute": "知",
     "tactic": "輸出",
@@ -42012,6 +42012,405 @@
     }
   },
   {
+    "id": "1176",
+    "title": "鋼鐵雙璧",
+    "name": "篠原幸紀&黑磐巖",
+    "fullName": "鋼鐵雙璧 篠原幸紀&黑磐巖",
+    "rarity": "SSR",
+    "organization": "CCG上位搜查官",
+    "stats": {
+      "hp": 776695,
+      "atk": 44867,
+      "def": 36271
+    },
+    "attribute": "知",
+    "tactic": "均衡",
+    "headUrl": "/assets/heroes/head/1176_head.png",
+    "activeSkills": [
+      {
+        "type": "Active",
+        "skillNum": 1,
+        "iconUrl": null,
+        "levels": [
+          {
+            "lv": 1,
+            "name": "主動技能-等級1",
+            "description": "使敵方全體獲得1回合慌亂效果，對敵方全體造成155%的超合擊傷害",
+            "effects": [
+              {
+                "text": "使敵方全體獲得1回合",
+                "isEffect": false
+              },
+              {
+                "text": "慌亂",
+                "isEffect": true,
+                "effectName": "慌亂",
+                "effectDesc": "受到來自施加者的傷害增加20%，使用主動技能後賦予自己獲得1回合內技能無法升級的效果"
+              },
+              {
+                "text": "效果，對敵方全體造成155%的",
+                "isEffect": false
+              },
+              {
+                "text": "超合擊",
+                "isEffect": true,
+                "effectName": "超合擊",
+                "effectDesc": "攻擊力增加50%，造成傷害增加50%"
+              },
+              {
+                "text": "傷害",
+                "isEffect": false
+              }
+            ]
+          },
+          {
+            "lv": 2,
+            "name": "主動技能-等級2",
+            "description": "使敵方全體獲得1回合慌亂效果，對敵方全體造成220%的超合擊傷害",
+            "effects": [
+              {
+                "text": "使敵方全體獲得1回合",
+                "isEffect": false
+              },
+              {
+                "text": "慌亂",
+                "isEffect": true,
+                "effectName": "慌亂",
+                "effectDesc": "受到來自施加者的傷害增加20%，使用主動技能後賦予自己獲得1回合內技能無法升級的效果"
+              },
+              {
+                "text": "效果，對敵方全體造成220%的",
+                "isEffect": false
+              },
+              {
+                "text": "超合擊",
+                "isEffect": true,
+                "effectName": "超合擊",
+                "effectDesc": "攻擊力增加50%，造成傷害增加50%"
+              },
+              {
+                "text": "傷害",
+                "isEffect": false
+              }
+            ]
+          },
+          {
+            "lv": 3,
+            "name": "主動技能-等級3",
+            "description": "使敵方全體獲得1回合慌亂效果，對敵方全體造成325%的超合擊傷害",
+            "effects": [
+              {
+                "text": "使敵方全體獲得1回合",
+                "isEffect": false
+              },
+              {
+                "text": "慌亂",
+                "isEffect": true,
+                "effectName": "慌亂",
+                "effectDesc": "受到來自施加者的傷害增加20%，使用主動技能後賦予自己獲得1回合內技能無法升級的效果"
+              },
+              {
+                "text": "效果，對敵方全體造成325%的",
+                "isEffect": false
+              },
+              {
+                "text": "超合擊",
+                "isEffect": true,
+                "effectName": "超合擊",
+                "effectDesc": "攻擊力增加50%，造成傷害增加50%"
+              },
+              {
+                "text": "傷害",
+                "isEffect": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "passiveSkills": [
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1176_p1",
+        "name": "不屈之壁壘",
+        "description": "戰鬥開始時使自己獲得警戒態勢效果，當自己首次受到致命傷害時，獲得以下效果：避免本次死亡，使自己生命值回復至50%，並使自己獲得決死防衛效果：下一次我方回合開始時，如果成功存活，使我方全體獲得決死防衛效果",
+        "effects": [
+          {
+            "text": "戰鬥開始時使自己獲得",
+            "isEffect": false
+          },
+          {
+            "text": "警戒態勢",
+            "isEffect": true,
+            "effectName": "警戒態勢",
+            "effectDesc": "任意角色行動時，將敵方角色所有護盾吸收並記錄吸收值，當我方角色造成傷害時，額外造成吸收值15%的額外傷害，最多不超過自己初始最大生命值的150%"
+          },
+          {
+            "text": "效果，當自己首次受到致命傷害時，獲得以下效果：避免本次死亡，使自己生命值回復至50%，並使自己獲得",
+            "isEffect": false
+          },
+          {
+            "text": "決死防衛",
+            "isEffect": true,
+            "effectName": "決死防衛",
+            "effectDesc": "吸收所有伤害，吸收量最多为获得决死防卫时警戒态势的记录值，达到记录值时效果解除"
+          },
+          {
+            "text": "效果：下一次我方回合開始時，如果成功存活，使我方全體獲得",
+            "isEffect": false
+          },
+          {
+            "text": "決死防衛",
+            "isEffect": true,
+            "effectName": "決死防衛",
+            "effectDesc": "吸收所有伤害，吸收量最多为获得决死防卫时警戒态势的记录值，达到记录值时效果解除"
+          },
+          {
+            "text": "效果",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/1176_p1.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1176_p2",
+        "name": "鐵壁保護",
+        "description": "战斗开始时使我方CCG角色获得協同作戰效果，我方场上存在協同作戰效果时使自己受到伤害减少20%，受到额外伤害减少40%，使敌方角色吸血率减少30%，回复率减少50%。我方回合结束时使带有協同作戰的我方角色回复施加者初始攻击力500%的生命值",
+        "effects": [
+          {
+            "text": "战斗开始时使我方CCG角色获得",
+            "isEffect": false
+          },
+          {
+            "text": "協同作戰",
+            "isEffect": true,
+            "effectName": "協同作戰",
+            "effectDesc": "攻擊相關能力增加6%，造成傷害增加8%，防禦力增加12%"
+          },
+          {
+            "text": "效果，我方场上存在",
+            "isEffect": false
+          },
+          {
+            "text": "協同作戰",
+            "isEffect": true,
+            "effectName": "協同作戰",
+            "effectDesc": "攻擊相關能力增加6%，造成傷害增加8%，防禦力增加12%"
+          },
+          {
+            "text": "效果时使自己受到伤害减少20%，受到额外伤害减少40%，使敌方角色吸血率减少30%，回复率减少50%。我方回合结束时使带有",
+            "isEffect": false
+          },
+          {
+            "text": "協同作戰",
+            "isEffect": true,
+            "effectName": "協同作戰",
+            "effectDesc": "攻擊相關能力增加6%，造成傷害增加8%，防禦力增加12%"
+          },
+          {
+            "text": "的我方角色回复施加者初始攻击力500%的生命值",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/1176_p2.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1176_p3",
+        "name": "雙璧猛攻",
+        "description": "戰鬥開始時，使我方CCG角色所有能力值增加16%，使自己獲得1回合內鐵壁架勢效果，鐵壁架勢效果解除時，使我方全體攻擊相關能力增加10%，使自己獲得敵方回合開始時，自己立刻釋放2級主動技能的效果",
+        "effects": [
+          {
+            "text": "戰鬥開始時，使我方CCG角色所有能力值增加16%，使自己獲得1回合內",
+            "isEffect": false
+          },
+          {
+            "text": "鐵壁架勢",
+            "isEffect": true,
+            "effectName": "鐵壁架勢",
+            "effectDesc": "所有能力值增加12%，將所有攻擊引導給自己，使我方角色受到全體技能傷害減少16%"
+          },
+          {
+            "text": "效果，",
+            "isEffect": false
+          },
+          {
+            "text": "鐵壁架勢",
+            "isEffect": true,
+            "effectName": "鐵壁架勢",
+            "effectDesc": "所有能力值增加12%，將所有攻擊引導給自己，使我方角色受到全體技能傷害減少16%"
+          },
+          {
+            "text": "效果解除時，使我方全體攻擊相關能力增加10%，使自己獲得敵方回合開始時，自己立刻釋放2級主動技能的效果",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/1176_p3.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1176_p4",
+        "name": "力量解放強化",
+        "description": "造成Weak時，賦予自己1回合內攻擊力增加10%的效果",
+        "effects": [
+          {
+            "text": "造成Weak時，賦予自己1回合內攻擊力增加10%的效果",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/ComPSkill_1.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1176_p5",
+        "name": "Weak",
+        "description": "力量解放後，賦予自己1回合內基本能力值增加10%的效果",
+        "effects": [
+          {
+            "text": "力量解放後，賦予自己1回合內基本能力值增加10%的效果",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/ComPSkill_2.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "resonance",
+        "id": "1176_rp2",
+        "name": "鐵壁保護",
+        "description": "战斗开始时使我方CCG角色获得協同作戰效果，我方场上存在協同作戰效果时使自己受到伤害减少20%，受到额外伤害减少40%，使敌方角色吸血率减少30%，回复率减少50%，我方回合结束时使带有協同作戰的我方角色回复施加者初始攻击力500%的生命值，该回复效果对自己翻倍",
+        "effects": [
+          {
+            "text": "战斗开始时使我方CCG角色获得",
+            "isEffect": false
+          },
+          {
+            "text": "協同作戰",
+            "isEffect": true,
+            "effectName": "協同作戰",
+            "effectDesc": "攻擊相關能力增加6%，造成傷害增加8%，防禦力增加12%"
+          },
+          {
+            "text": "效果，我方场上存在",
+            "isEffect": false
+          },
+          {
+            "text": "協同作戰",
+            "isEffect": true,
+            "effectName": "協同作戰",
+            "effectDesc": "攻擊相關能力增加6%，造成傷害增加8%，防禦力增加12%"
+          },
+          {
+            "text": "效果时使自己受到伤害减少20%，受到额外伤害减少40%，使敌方角色吸血率减少30%，回复率减少50%，我方回合结束时使带有",
+            "isEffect": false
+          },
+          {
+            "text": "協同作戰",
+            "isEffect": true,
+            "effectName": "協同作戰",
+            "effectDesc": "攻擊相關能力增加6%，造成傷害增加8%，防禦力增加12%"
+          },
+          {
+            "text": "的我方角色回复施加者初始攻击力500%的生命值，该回复效果对自己翻倍",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/1176_p2.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "orb",
+        "id": "1176_ep9",
+        "name": null,
+        "description": "我方角色使用主動技能後使該角色破擊率增加6%，最多增加12%，我方回合開始時解除自己2個減益效果，之後如果自己沒有減益效果，使自己1回合內攻擊力增加12%",
+        "effects": [
+          {
+            "text": "我方角色使用主動技能後使該角色破擊率增加6%，最多增加12%，我方回合開始時解除自己2個減益效果，之後如果自己沒有減益效果，使自己1回合內攻擊力增加12%",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-orb/Equip_HE_UR_1176.png"
+      }
+    ],
+    "tiers": [
+      {
+        "tier": 1,
+        "effects": [
+          {
+            "description": "戰鬥開始時，1回合內使自己獲得最大生命5%的護盾"
+          },
+          {
+            "description": "我方角色回復率增加5%"
+          },
+          {
+            "description": "戰鬥開始時，使自己獲得免疫阻斷的效果，我方場上的角色少於3人時解除此效果"
+          },
+          {
+            "description": "生命值首次低於20%時使自己獲得1回合內攻擊力增加8%的效果"
+          },
+          {
+            "description": "當我方回合時，1回合內使自己獲得最大生命5%的護盾"
+          }
+        ]
+      },
+      {
+        "tier": 2,
+        "effects": [
+          {
+            "description": "戰鬥開始時，1回合內使自己最大生命值增加10%"
+          },
+          {
+            "description": "戰鬥開始時，使自己暴擊抵抗增加10%"
+          },
+          {
+            "description": "首次有我方角色生命值低於50%時賦予敵方角色1回合內破擊率減少8%的效果"
+          },
+          {
+            "description": "釋放主動技能後解除自己1個減益效果，並使自己獲得1回合內造成傷害增加4%的效果"
+          },
+          {
+            "description": "戰鬥開始時，使自己最大生命值增加10%"
+          }
+        ]
+      },
+      {
+        "tier": 3,
+        "effects": [
+          {
+            "description": "戰鬥開始時，1回合內使自己受到主動技能傷害減少5%"
+          },
+          {
+            "description": "戰鬥開始時，使自己獲得受到主動技能傷害減少6%和受到非主動技能傷害減少6%的效果，該效果每回合僅能生效1次"
+          },
+          {
+            "description": "我方【CCG】角色暴擊防禦增加10%"
+          },
+          {
+            "description": "戰鬥開始時，使自己的格擋率不能低於初始值"
+          },
+          {
+            "description": "戰鬥開始時，使自己受到主動技能傷害減少5%"
+          }
+        ]
+      }
+    ],
+    "effectDefs": {
+      "慌亂": "*慌亂：受到來自施加者的傷害增加20%，使用主動技能後賦予自己獲得1回合內技能無法升級的效果",
+      "合擊": "*合擊：攻擊力增加30%，造成傷害增加30%",
+      "超合擊": "*超合擊：攻擊力增加50%，造成傷害增加50%",
+      "警戒態勢": "*警戒態勢：任意角色行動時，將敵方角色所有護盾吸收並記錄吸收值，當我方角色造成傷害時，額外造成吸收值15%的額外傷害，最多不超過自己初始最大生命值的150%",
+      "決死防衛": "*决死防卫：吸收所有伤害，吸收量最多为获得决死防卫时警戒态势的记录值，达到记录值时效果解除",
+      "協同作戰": "*協同作戰：攻擊相關能力增加6%，造成傷害增加8%，防禦力增加12%",
+      "鐵壁架勢": "*鐵壁架勢：所有能力值增加12%，將所有攻擊引導給自己，使我方角色受到全體技能傷害減少16%"
+    }
+  },
+  {
     "id": "1177",
     "title": "癲狂小丑",
     "name": "帆糸蘿瑪",
@@ -43548,9 +43947,9 @@
     "rarity": "SSR",
     "organization": "CCG上位搜查官",
     "stats": {
-      "hp": 681528,
-      "atk": 43946,
-      "def": 31964
+      "hp": 705320,
+      "atk": 44867,
+      "def": 33187
     },
     "attribute": "力",
     "tactic": "輸出",
@@ -43917,9 +44316,9 @@
     "rarity": "SSR",
     "organization": "青桐樹",
     "stats": {
-      "hp": 691520,
-      "atk": 42536,
-      "def": 32907
+      "hp": 731966,
+      "atk": 43111,
+      "def": 33621
     },
     "attribute": "力",
     "tactic": "均衡",
@@ -44324,9 +44723,9 @@
     "rarity": "SSR",
     "organization": "CCG上位搜查官",
     "stats": {
-      "hp": 703892,
-      "atk": 40291,
-      "def": 33850
+      "hp": 745290,
+      "atk": 41155,
+      "def": 33977
     },
     "attribute": "速",
     "tactic": "輔助",
@@ -44340,20 +44739,65 @@
           {
             "lv": 1,
             "name": "主動技能-等級1",
-            "description": null,
-            "effects": []
+            "description": "使目標1回合內攻擊時暴擊率視為0，對目標造成攻擊力217%的穿刺傷害",
+            "effects": [
+              {
+                "text": "使目標1回合內攻擊時暴擊率視為0，對目標造成攻擊力217%的",
+                "isEffect": false
+              },
+              {
+                "text": "穿刺",
+                "isEffect": true,
+                "effectName": "穿刺",
+                "effectDesc": "無視目標的防禦力"
+              },
+              {
+                "text": "傷害",
+                "isEffect": false
+              }
+            ]
           },
           {
             "lv": 2,
             "name": "主動技能-等級2",
-            "description": null,
-            "effects": []
+            "description": "使目標1回合內攻擊時暴擊率視為0，對目標造成攻擊力290%的穿刺傷害",
+            "effects": [
+              {
+                "text": "使目標1回合內攻擊時暴擊率視為0，對目標造成攻擊力290%的",
+                "isEffect": false
+              },
+              {
+                "text": "穿刺",
+                "isEffect": true,
+                "effectName": "穿刺",
+                "effectDesc": "無視目標的防禦力"
+              },
+              {
+                "text": "傷害",
+                "isEffect": false
+              }
+            ]
           },
           {
             "lv": 3,
             "name": "主動技能-等級3",
-            "description": null,
-            "effects": []
+            "description": "使目標1回合內攻擊時暴擊率視為0，對目標造成攻擊力520%的穿刺傷害",
+            "effects": [
+              {
+                "text": "使目標1回合內攻擊時暴擊率視為0，對目標造成攻擊力520%的",
+                "isEffect": false
+              },
+              {
+                "text": "穿刺",
+                "isEffect": true,
+                "effectName": "穿刺",
+                "effectDesc": "無視目標的防禦力"
+              },
+              {
+                "text": "傷害",
+                "isEffect": false
+              }
+            ]
           }
         ]
       }
@@ -44363,27 +44807,92 @@
         "type": "Passive",
         "subtype": "passive",
         "id": "1183_p1",
-        "name": null,
-        "description": null,
-        "effects": [],
+        "name": "阻擋",
+        "description": "【補位也生效】當敵方角色行動後，使我方CCG角色獲得1個阻擋效果，根據我方角色帶有阻擋效果的數量使該角色獲得以下效果：達到1個時：受到傷害減少30%，達到2個時：暴擊抵抗增加40%，暴擊防禦增加40%，達到3個時：受到攻擊前使本次技能係數減少20%，當我方回合開始時，解除所有阻擋效果，並使我方全體1回合內攻擊力增加10%，破擊率增加12%的效果",
+        "effects": [
+          {
+            "text": "【補位也生效】當敵方角色行動後，使我方CCG角色獲得1個",
+            "isEffect": false
+          },
+          {
+            "text": "阻擋",
+            "isEffect": true,
+            "effectName": "阻擋",
+            "effectDesc": "受到攻擊時，使攻擊者本次攻擊的攻擊力減少6%，破擊率減少8%，限疊加5次"
+          },
+          {
+            "text": "效果，根據我方角色帶有",
+            "isEffect": false
+          },
+          {
+            "text": "阻擋",
+            "isEffect": true,
+            "effectName": "阻擋",
+            "effectDesc": "受到攻擊時，使攻擊者本次攻擊的攻擊力減少6%，破擊率減少8%，限疊加5次"
+          },
+          {
+            "text": "效果的數量使該角色獲得以下效果：達到1個時：受到傷害減少30%，達到2個時：暴擊抵抗增加40%，暴擊防禦增加40%，達到3個時：受到攻擊前使本次技能係數減少20%，當我方回合開始時，解除所有",
+            "isEffect": false
+          },
+          {
+            "text": "阻擋",
+            "isEffect": true,
+            "effectName": "阻擋",
+            "effectDesc": "受到攻擊時，使攻擊者本次攻擊的攻擊力減少6%，破擊率減少8%，限疊加5次"
+          },
+          {
+            "text": "效果，並使我方全體1回合內攻擊力增加10%，破擊率增加12%的效果",
+            "isEffect": false
+          }
+        ],
         "iconUrl": "/assets/heroes/skill-passive/1183_p1.png"
       },
       {
         "type": "Passive",
         "subtype": "passive",
         "id": "1183_p2",
-        "name": null,
-        "description": null,
-        "effects": [],
+        "name": "CCG能力強化",
+        "description": "【補位也生效】使我方CCG角色基本能力值增加20%，最大生命值增加30%，使敌方全体吸血率减少30%，回复率减少50%，战斗开始时赋予敌方角色使用主动技能后，使我方行动位上的技能等级下降的效果，当自己从补位登场时对敌方全体造成攻击力280%的猛擊伤害",
+        "effects": [
+          {
+            "text": "【補位也生效】使我方CCG角色基本能力值增加20%，最大生命值增加30%，使敌方全体吸血率减少30%，回复率减少50%，战斗开始时赋予敌方角色使用主动技能后，使我方行动位上的技能等级下降的效果，当自己从补位登场时对敌方全体造成攻击力280%的",
+            "isEffect": false
+          },
+          {
+            "text": "猛擊",
+            "isEffect": true,
+            "effectName": "猛擊",
+            "effectDesc": "無視防禦力和格擋率"
+          },
+          {
+            "text": "伤害",
+            "isEffect": false
+          }
+        ],
         "iconUrl": "/assets/heroes/skill-passive/1183_p2.png"
       },
       {
         "type": "Passive",
         "subtype": "passive",
         "id": "1183_p3",
-        "name": null,
-        "description": null,
-        "effects": [],
+        "name": "戰線支援",
+        "description": "【補位也生效】戰鬥開始時，使我方初始生命值最低的CCG角色獲得支援防禦效果，我方回合開始時，使我方滿生命值的CCG角色1回合內造成傷害增加40%，所有能力值增加10%",
+        "effects": [
+          {
+            "text": "【補位也生效】戰鬥開始時，使我方初始生命值最低的CCG角色獲得",
+            "isEffect": false
+          },
+          {
+            "text": "支援防禦",
+            "isEffect": true,
+            "effectName": "支援防禦",
+            "effectDesc": "防禦力增加15%，受到傷害量減少20%，當自己生命值比例首次低於40%時，使自己1回合內獲得施加者初始生命值100%的護盾，並且使自己1回合內帶有護盾時造成傷害增加15%"
+          },
+          {
+            "text": "效果，我方回合開始時，使我方滿生命值的CCG角色1回合內造成傷害增加40%，所有能力值增加10%",
+            "isEffect": false
+          }
+        ],
         "iconUrl": "/assets/heroes/skill-passive/1183_p3.png"
       },
       {
@@ -44391,8 +44900,13 @@
         "subtype": "passive",
         "id": "1183_p4",
         "name": "力量解放強化",
-        "description": null,
-        "effects": [],
+        "description": "力量解放後，賦予自己1回合內受到的傷害減少12%的效果",
+        "effects": [
+          {
+            "text": "力量解放後，賦予自己1回合內受到的傷害減少12%的效果",
+            "isEffect": false
+          }
+        ],
         "iconUrl": "/assets/heroes/skill-passive/ComPSkill_1.png"
       },
       {
@@ -44400,10 +44914,10 @@
         "subtype": "passive",
         "id": "1183_p5",
         "name": "Weak",
-        "description": "造成Weak時，賦予目標1回合內基本能力值減少10%的效果",
+        "description": "造成Weak時，賦予目標1回合內防禦相關能力減少10%效果",
         "effects": [
           {
-            "text": "造成Weak時，賦予目標1回合內基本能力值減少10%的效果",
+            "text": "造成Weak時，賦予目標1回合內防禦相關能力減少10%效果",
             "isEffect": false
           }
         ],
@@ -44413,9 +44927,34 @@
         "type": "Passive",
         "subtype": "resonance",
         "id": "1183_rp2",
-        "name": null,
-        "description": null,
-        "effects": [],
+        "name": "CCG能力強化",
+        "description": "【補位也生效】使我方CCG角色基本能力值增加20%，最大生命值增加30%，使敵方全體吸血率減少30%，回復率減少50%，戰鬥開始時賦予敵方角色使用主動技能後，使我方行動位上的技能等級下降的效果，當自己從補位登場時對敵方全體造成攻擊力280%的猛擊傷害，使生命值低於50%的敵方角色1回合內獲得致死效果，使我方角色獲得受到下2次主動技能傷害量減少80%和受到下2次非主動技能傷害量減少80%的效果，該效果持續到我方回合結束",
+        "effects": [
+          {
+            "text": "【補位也生效】使我方CCG角色基本能力值增加20%，最大生命值增加30%，使敵方全體吸血率減少30%，回復率減少50%，戰鬥開始時賦予敵方角色使用主動技能後，使我方行動位上的技能等級下降的效果，當自己從補位登場時對敵方全體造成攻擊力280%的",
+            "isEffect": false
+          },
+          {
+            "text": "猛擊",
+            "isEffect": true,
+            "effectName": "猛擊",
+            "effectDesc": "無視防禦力和格擋率"
+          },
+          {
+            "text": "傷害，使生命值低於50%的敵方角色1回合內獲得",
+            "isEffect": false
+          },
+          {
+            "text": "致死",
+            "isEffect": true,
+            "effectName": "致死",
+            "effectDesc": "無法觸發所有回復效果"
+          },
+          {
+            "text": "效果，使我方角色獲得受到下2次主動技能傷害量減少80%和受到下2次非主動技能傷害量減少80%的效果，該效果持續到我方回合結束",
+            "isEffect": false
+          }
+        ],
         "iconUrl": "/assets/heroes/skill-passive/1183_p2.png"
       },
       {
@@ -44423,8 +44962,13 @@
         "subtype": "orb",
         "id": "1183_ep9",
         "name": null,
-        "description": null,
-        "effects": [],
+        "description": "【補位也生效】戰鬥開始時，使我方行動位數量不會減少至3個以下，我方角色暴擊抵抗增加8%，我方角色受到暴擊時使該角色1回合內受到傷害減少4%，最多減少12%",
+        "effects": [
+          {
+            "text": "【補位也生效】戰鬥開始時，使我方行動位數量不會減少至3個以下，我方角色暴擊抵抗增加8%，我方角色受到暴擊時使該角色1回合內受到傷害減少4%，最多減少12%",
+            "isEffect": false
+          }
+        ],
         "iconUrl": "/assets/heroes/skill-orb/Equip_HE_UR_1183.png"
       }
     ],
@@ -44436,13 +44980,13 @@
             "description": "戰鬥開始時，1回合內使自己獲得最大生命5%的護盾"
           },
           {
-            "description": null
+            "description": "【補位也生效】PVP中我方角色防御力增加6%"
           },
           {
             "description": "戰鬥開始時，1回合內使自己免疫阻斷效果"
           },
           {
-            "description": null
+            "description": "【補位也生效】我方角色暴擊防禦增加6%"
           },
           {
             "description": "當我方回合時，1回合內使自己獲得最大生命5%的護盾"
@@ -44456,13 +45000,13 @@
             "description": "戰鬥開始時，1回合內使自己最大生命值增加10%"
           },
           {
-            "description": null
+            "description": "我方角色回復率增加5%"
           },
           {
-            "description": null
+            "description": "【補位也生效】敵方角色行動後使該角色1回合內暴擊傷害減少4%，限疊加3次"
           },
           {
-            "description": null
+            "description": "從補位登場時使我方角色1回合內攻擊力增加5%"
           },
           {
             "description": "戰鬥開始時，使自己最大生命值增加10%"
@@ -44476,13 +45020,13 @@
             "description": "戰鬥開始時，1回合內使自己受到主動技能傷害減少5%"
           },
           {
-            "description": null
+            "description": "戰鬥中受到傷害減少10%"
           },
           {
-            "description": null
+            "description": "我方角色基本能力值增加5%"
           },
           {
-            "description": null
+            "description": "【補位也生效】我方CCG角色最大生命值增加8%"
           },
           {
             "description": "戰鬥開始時，使自己受到主動技能傷害減少5%"
@@ -44491,7 +45035,315 @@
       }
     ],
     "effectDefs": {
-      "超越": "*超越：生命值不能低於1點，免疫所有立即死亡效果，所有能力值增加6%，持續1回合"
+      "穿刺": "*穿刺：無視目標的防禦力",
+      "阻擋": "*阻擋：受到攻擊時，使攻擊者本次攻擊的攻擊力減少6%，破擊率減少8%，限疊加5次",
+      "猛擊": "*猛擊：無視防禦力和格擋率",
+      "支援防禦": "*支援防禦：防禦力增加15%，受到傷害量減少20%，當自己生命值比例首次低於40%時，使自己1回合內獲得施加者初始生命值100%的護盾，並且使自己1回合內帶有護盾時造成傷害增加15%",
+      "致死": "*致死：無法觸發所有回復效果"
+    }
+  },
+  {
+    "id": "1184",
+    "title": "聖誕",
+    "name": "高槻泉",
+    "fullName": "聖誕 高槻泉",
+    "rarity": "SSR",
+    "organization": "青桐樹",
+    "stats": {
+      "hp": 735773,
+      "atk": 42449,
+      "def": 37265
+    },
+    "attribute": "速",
+    "tactic": "輔助",
+    "headUrl": "/assets/heroes/head/1184_head.png",
+    "activeSkills": [
+      {
+        "type": "Active",
+        "skillNum": 1,
+        "iconUrl": null,
+        "levels": [
+          {
+            "lv": 1,
+            "name": "主動技能-等級1",
+            "description": "賦予我方全體1回合內攻擊相關能力增加6%的效果，限疊加2次，使我方角色下一次主動技能傷害增加20%，限疊加2次",
+            "effects": [
+              {
+                "text": "賦予我方全體1回合內攻擊相關能力增加6%的效果，限疊加2次，使我方角色下一次主動技能傷害增加20%，限疊加2次",
+                "isEffect": false
+              }
+            ]
+          },
+          {
+            "lv": 2,
+            "name": "主動技能-等級2",
+            "description": "賦予我方全體2回合內攻擊相關能力增加6%的效果，限疊加2次，使我方角色下一次主動技能傷害增加20%，限疊加2次",
+            "effects": [
+              {
+                "text": "賦予我方全體2回合內攻擊相關能力增加6%的效果，限疊加2次，使我方角色下一次主動技能傷害增加20%，限疊加2次",
+                "isEffect": false
+              }
+            ]
+          },
+          {
+            "lv": 3,
+            "name": "主動技能-等級3",
+            "description": "賦予我方全體2回合內攻擊相關能力增加10%的效果，限疊加2次，使我方角色下一次主動技能傷害增加20%，限疊加2次",
+            "effects": [
+              {
+                "text": "賦予我方全體2回合內攻擊相關能力增加10%的效果，限疊加2次，使我方角色下一次主動技能傷害增加20%，限疊加2次",
+                "isEffect": false
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "passiveSkills": [
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1184_p1",
+        "name": "謀略",
+        "description": "當我方角色使用主動技能前，消耗技能區自己等級最高的主動技能卡，立刻釋放3級主動技能，如果技能區沒有主動技能卡，使我方全體獲得1層謀略效果，限疊加3次，效果持續至我方回合結束",
+        "effects": [
+          {
+            "text": "當我方角色使用主動技能前，消耗技能區自己等級最高的主動技能卡，立刻釋放3級主動技能，如果技能區沒有主動技能卡，使我方全體獲得1層",
+            "isEffect": false
+          },
+          {
+            "text": "謀略",
+            "isEffect": true,
+            "effectName": "謀略",
+            "effectDesc": "造成傷害增加5%，造成非主動技能傷害增加5%"
+          },
+          {
+            "text": "效果，限疊加3次，效果持續至我方回合結束",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/1184_p1.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1184_p2",
+        "name": "青桐樹能力強化",
+        "description": "使我方青銅樹角色基本能力值增加30%，造成傷害增加12%，自己獲得謀略效果時使我方角色暴擊率和暴擊傷害增加6%，持續至我方回合結束，釋放3級主動技能時使我方角色攻擊相關能力增加6%，持續至我方回合結束",
+        "effects": [
+          {
+            "text": "使我方青銅樹角色基本能力值增加30%，造成傷害增加12%，自己獲得",
+            "isEffect": false
+          },
+          {
+            "text": "謀略",
+            "isEffect": true,
+            "effectName": "謀略",
+            "effectDesc": "造成傷害增加5%，造成非主動技能傷害增加5%"
+          },
+          {
+            "text": "效果時使我方角色暴擊率和暴擊傷害增加6%，持續至我方回合結束，釋放3級主動技能時使我方角色攻擊相關能力增加6%，持續至我方回合結束",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/1184_p2.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1184_p3",
+        "name": "殺氣",
+        "description": "戰鬥開始時使我方角色受到傷害減少20%，我方角色每有25%的生命值，使該角色1回合內受到傷害減少8%，我方回合開始時，自己每有25%的生命值，獲得1個殺氣效果。通過消耗技能卡釋放主動技能時獲得1個殺氣效果，失去所有殺氣效果時使自己回復10%的最大生命值",
+        "effects": [
+          {
+            "text": "戰鬥開始時使我方角色受到傷害減少20%，我方角色每有25%的生命值，使該角色1回合內受到傷害減少8%，我方回合開始時，自己每有25%的生命值，獲得1個",
+            "isEffect": false
+          },
+          {
+            "text": "殺氣",
+            "isEffect": true,
+            "effectName": "殺氣",
+            "effectDesc": "我方角色使用主動技能時依照主動技能的等級，使該次技能的攻擊力增加6%、7%、7%，限疊加6次，我方回合結束時解除"
+          },
+          {
+            "text": "效果。通過消耗技能卡釋放主動技能時獲得1個",
+            "isEffect": false
+          },
+          {
+            "text": "殺氣",
+            "isEffect": true,
+            "effectName": "殺氣",
+            "effectDesc": "我方角色使用主動技能時依照主動技能的等級，使該次技能的攻擊力增加6%、7%、7%，限疊加6次，我方回合結束時解除"
+          },
+          {
+            "text": "效果，失去所有",
+            "isEffect": false
+          },
+          {
+            "text": "殺氣",
+            "isEffect": true,
+            "effectName": "殺氣",
+            "effectDesc": "我方角色使用主動技能時依照主動技能的等級，使該次技能的攻擊力增加6%、7%、7%，限疊加6次，我方回合結束時解除"
+          },
+          {
+            "text": "效果時使自己回復10%的最大生命值",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/1184_p3.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1184_p4",
+        "name": "力量解放強化",
+        "description": "力量解放後，賦予自己1回合內受到的傷害減少12%的效果",
+        "effects": [
+          {
+            "text": "力量解放後，賦予自己1回合內受到的傷害減少12%的效果",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/ComPSkill_1.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "passive",
+        "id": "1184_p5",
+        "name": "Weak",
+        "description": "造成Weak時，賦予目標1回合內基本能力值減少10%的效果",
+        "effects": [
+          {
+            "text": "造成Weak時，賦予目標1回合內基本能力值減少10%的效果",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/ComPSkill_2.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "resonance",
+        "id": "1184_rp3",
+        "name": "殺氣",
+        "description": "戰鬥開始時使我方角色受到傷害減少20%，我方角色每有25%的生命值，使該角色1回合內受到傷害減少8%，我方回合開始時，自己每有25%的生命值，獲得1個殺氣效果。通過消耗技能卡釋放主動技能時獲得1個殺氣效果，我方回合結束時解除所有殺氣效果，並使自己回復10%的最大生命值，首次有我方角色生命值比例低於50%時，消耗技能區所有能量卡，使所有敵方角色技能等級下降",
+        "effects": [
+          {
+            "text": "戰鬥開始時使我方角色受到傷害減少20%，我方角色每有25%的生命值，使該角色1回合內受到傷害減少8%，我方回合開始時，自己每有25%的生命值，獲得1個",
+            "isEffect": false
+          },
+          {
+            "text": "殺氣",
+            "isEffect": true,
+            "effectName": "殺氣",
+            "effectDesc": "我方角色使用主動技能時依照主動技能的等級，使該次技能的攻擊力增加6%、7%、7%，限疊加6次，我方回合結束時解除"
+          },
+          {
+            "text": "效果。通過消耗技能卡釋放主動技能時獲得1個",
+            "isEffect": false
+          },
+          {
+            "text": "殺氣",
+            "isEffect": true,
+            "effectName": "殺氣",
+            "effectDesc": "我方角色使用主動技能時依照主動技能的等級，使該次技能的攻擊力增加6%、7%、7%，限疊加6次，我方回合結束時解除"
+          },
+          {
+            "text": "效果，我方回合結束時解除所有",
+            "isEffect": false
+          },
+          {
+            "text": "殺氣",
+            "isEffect": true,
+            "effectName": "殺氣",
+            "effectDesc": "我方角色使用主動技能時依照主動技能的等級，使該次技能的攻擊力增加6%、7%、7%，限疊加6次，我方回合結束時解除"
+          },
+          {
+            "text": "效果，並使自己回復10%的最大生命值，首次有我方角色生命值比例低於50%時，消耗技能區所有能量卡，使所有敵方角色技能等級下降",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-passive/1184_p3.png"
+      },
+      {
+        "type": "Passive",
+        "subtype": "orb",
+        "id": "1184_ep9",
+        "name": null,
+        "description": "使生命值高於50%的我方角色暴擊傷害增加10%，生命值低於50%的我方角色暴擊防禦增加10%，釋放3級主動技能時使自己1回合內受到主動技能傷害減少10%",
+        "effects": [
+          {
+            "text": "使生命值高於50%的我方角色暴擊傷害增加10%，生命值低於50%的我方角色暴擊防禦增加10%，釋放3級主動技能時使自己1回合內受到主動技能傷害減少10%",
+            "isEffect": false
+          }
+        ],
+        "iconUrl": "/assets/heroes/skill-orb/Equip_HE_UR_1184.png"
+      }
+    ],
+    "tiers": [
+      {
+        "tier": 1,
+        "effects": [
+          {
+            "description": "戰鬥開始時，1回合內使自己獲得最大生命5%的護盾"
+          },
+          {
+            "description": "戰鬥開始時，使我方角色破擊率不能低於初始值"
+          },
+          {
+            "description": "我方角色暴擊防禦增加8%"
+          },
+          {
+            "description": "帶有殺氣效果時使我方角色破擊率增加6%，沒有殺氣效果時使自己受到傷害減少5%"
+          },
+          {
+            "description": "當我方回合時，1回合內使自己獲得最大生命5%的護盾"
+          }
+        ]
+      },
+      {
+        "tier": 2,
+        "effects": [
+          {
+            "description": "戰鬥開始時，1回合內使自己最大生命值增加10%"
+          },
+          {
+            "description": "釋放主動技能時依照技能等級獲得相同數量的格擋率增加4%效果，限疊加3次，持續1回合"
+          },
+          {
+            "description": "受到攻擊時賦予攻擊者1回合內攻擊力減少5%的效果"
+          },
+          {
+            "description": "自己生命值首次低於50%時使自己受到下1次技能傷害量減少70%"
+          },
+          {
+            "description": "戰鬥開始時，使自己最大生命值增加10%"
+          }
+        ]
+      },
+      {
+        "tier": 3,
+        "effects": [
+          {
+            "description": "戰鬥開始時，1回合內使自己受到主動技能傷害減少5%"
+          },
+          {
+            "description": "我方角色暴擊率增加5%"
+          },
+          {
+            "description": "免疫阻斷效果"
+          },
+          {
+            "description": "戰鬥開始時，使自己暴擊抵抗增加5%"
+          },
+          {
+            "description": "戰鬥開始時，使自己受到主動技能傷害減少5%"
+          }
+        ]
+      }
+    ],
+    "effectDefs": {
+      "謀略": "*謀略：造成傷害增加5%，造成非主動技能傷害增加5%",
+      "殺氣": "*殺氣：我方角色使用主動技能時依照主動技能的等級，使該次技能的攻擊力增加6%、7%、7%，限疊加6次，我方回合結束時解除"
     }
   }
 ]
